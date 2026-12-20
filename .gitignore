@@ -1,0 +1,5 @@
+# Python bytecode caches created when the script is imported or run
+__pycache__/
+*.pyc
+# Scan output: universe and watchlist files are regenerated on every run
+trader/

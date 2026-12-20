@@ -1,0 +1,39 @@
+# trader-scanner-tsx
+
+A Claude Code skill that scans stocks on the **Toronto Stock Exchange (TSX)**
+for chart setups on daily closes: 20-day closing-high breakout, bull flag,
+reclaimed the 20-day average, oversold (RSI under 30) and oversold bounce.
+
+It is a TSX companion to `trader-scanner` from
+[Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill)
+and uses the same setup rules. The code here is a separate, standalone script
+(Python standard library only).
+
+## Install
+
+Copy this folder to your personal skills folder:
+
+- Windows: `%USERPROFILE%\.claude\skills\trader-scanner-tsx\`
+- macOS / Linux: `~/.claude/skills/trader-scanner-tsx/`
+
+Then start a new Claude Code session and type `/trader-scanner-tsx`.
+
+## Run it directly
+
+```bash
+python scan_tsx.py universe                     # TSX directory -> trader/universe-tsx.txt
+python scan_tsx.py daily                        # scan -> trader/watchlist-tsx.json
+python scan_tsx.py daily --symbols RY,TD,SHOP,BBD.B
+python scan_tsx.py universe --include etf,cdr   # also ETFs/funds and CDRs
+```
+
+## Data
+
+- Symbol list: the JSON behind tsx.com's company search (unofficial, may change).
+- Prices: Yahoo Finance daily bars (free, unofficial, delayed), in CAD.
+- TSX Venture is not covered; intraday scans are not included.
+
+## Disclaimer
+
+Education and tooling, not financial advice. A scan is a list of charts that
+match a rule, not a list of stocks to buy.
