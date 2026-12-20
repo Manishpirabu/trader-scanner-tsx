@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """TSX Chart Scanner (skill: trader-scanner-tsx). Standard library only.
 
+Copyright (c) 2026 Manishpirabu. MIT License, see LICENSE. Provided "AS IS",
+without warranty. Educational use only, NOT financial advice: see DISCLAIMER.md.
+
 PURPOSE
     Scan the Toronto Stock Exchange (TSX) for chart setups on DAILY closes,
     using the same five rules as the US `trader-scanner` skill:

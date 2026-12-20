@@ -100,4 +100,7 @@ Hits are listed most traded first (price times volume).
   were usable, and the date of the closes. Prices are CAD and delayed.
 - Say "matched a rule", never "a buy", "a winner" or "a good trade".
 - Never print a P&L, a return or a profit figure, never say which stock to buy.
-- Education and tooling, not financial advice.
+- Education and tooling, not financial advice. Never give personal investment
+  advice; if asked where to invest, say so and suggest a registered professional.
+- Data is third-party, delayed and may be wrong: tell the user to verify prices
+  with an official source before acting.

@@ -35,5 +35,16 @@ python scan_tsx.py universe --include etf,cdr   # also ETFs/funds and CDRs
 
 ## Disclaimer
 
-Education and tooling, not financial advice. A scan is a list of charts that
-match a rule, not a list of stocks to buy.
+**Education and tooling only, not financial advice.** A scan is a list of charts
+that match a rule, not a list of stocks to buy. Investing involves risk, including
+the loss of all money invested. Read the full [DISCLAIMER](DISCLAIMER.md) before use.
+
+This project is independent and not affiliated with or endorsed by TSX Inc.,
+TMX Group, Yahoo or Anthropic. Market data is fetched by your own computer from
+third parties whose terms of use apply to you; this repository contains no market data.
+
+## License
+
+[MIT](LICENSE), provided "as is" without warranty. Setup rules derived from
+[day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) (MIT);
+see [NOTICE](NOTICE.md).
