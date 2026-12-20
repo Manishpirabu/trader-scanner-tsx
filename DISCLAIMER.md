@@ -41,10 +41,20 @@ This software does not include or redistribute any market data. When you run it,
 | tsx.com company directory (TMX Group) | list of TSX-listed securities | the JSON behind tsx.com's public company search; not an official API |
 | Yahoo Finance | daily prices | unofficial, undocumented endpoints |
 
-These sources have their own terms of use, which may restrict automated access,
-commercial use or redistribution of their data. **You are responsible** for
-reading and complying with those terms. Do not redistribute or sell data
-obtained with this software unless the data provider allows it.
+These sources have their own terms of use, and they may **prohibit this kind of use**:
+
+- **Yahoo's Terms of Service** restrict collecting data from its services by
+  automated means such as robots, spiders or scrapers. This software does exactly
+  that, and Yahoo does not offer a public finance API. Yahoo may rate-limit, block
+  or change its endpoints at any time.
+- **TMX / TSX websites** state that their content is copyrighted and their data
+  carries licence conditions. Reuse of listed-issuer data may require a licence.
+
+**You are responsible** for reading the current terms of each source and deciding
+whether your use is allowed. The author does not have permission from Yahoo, TSX
+or TMX to use their data this way. Do not redistribute, publish or sell any data
+obtained with this software. Use it only for personal, low-volume research, and
+expect it to stop working without notice.
 
 ## Trademarks and affiliation
 

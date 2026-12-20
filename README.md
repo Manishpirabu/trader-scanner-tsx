@@ -33,6 +33,13 @@ python scan_tsx.py universe --include etf,cdr   # also ETFs/funds and CDRs
 - Prices: Yahoo Finance daily bars (free, unofficial, delayed), in CAD.
 - TSX Venture is not covered; intraday scans are not included.
 
+## Data terms (read before use)
+
+This tool fetches data from Yahoo Finance and tsx.com. Both sources' terms may
+prohibit automated access and reuse of their data, and the author has no
+permission from either. You run it at your own risk, for personal, low-volume
+use only. Do not redistribute the data. See [DISCLAIMER](DISCLAIMER.md).
+
 ## Disclaimer
 
 **Education and tooling only, not financial advice.** A scan is a list of charts
